@@ -1,0 +1,45 @@
+header{
+    font-size: 50px;
+    font-style: oblique;
+    padding: 50px;
+    text-align: center;
+    background-color: #96A78D;
+
+}
+.first{
+    background-color: white;
+    display: grid;
+    grid-template-columns: 250px 1085px;
+}
+.links{
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #D9E9CF;
+    text-decoration: underline;
+    padding-top: 10px;
+}
+.parent{
+    padding-left: 10px;
+    background-color: #B6CEB4;
+    
+}
+
+footer{
+    font-size: 22px;
+    background-color: #F0F0F0;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 1px;
+
+}
+p{
+    font-size: 23px;
+}
+h2{
+    font-size: 32px;
+    font-weight: bold;
+}
+ul{
+    font-style: oblique;
+}
+
